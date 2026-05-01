@@ -13,10 +13,10 @@ By installing or using MindTrack, you agree to the practices described below. If
 
 MindTrack is operated by:
 
-**Melih Özt**  
-[Street Address]  
-[Postal Code, City]  
-[Country]  
+**Melih Ramazan Öztürk**  
+Karl-Zurlo-Str.11  
+40885 Ratingen  
+Germany
 Email: iscoresport@gmail.com
 
 (See the Imprint for full contact details.)
@@ -151,6 +151,6 @@ We may update this Privacy Policy from time to time, for example to reflect new 
 
 If you have any questions about this Privacy Policy or our handling of data, contact us at:
 
-**Email:** clashmozt@gmail.com
+**Email:** iscoresport@gmail.com
 
 We will respond within a reasonable timeframe.
